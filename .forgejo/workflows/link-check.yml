@@ -1,3 +1,6 @@
+# Forgejo (moved from .github/workflows/link-check.yml, 2026-11-25): on the Beelink's runner. The job
+# image (node:22-bookworm) has python3 and curl. The issue goes to this repository on Forgejo, and the
+# report is kept as a run artifact (upload-artifact@v3, the version Forgejo supports).
 name: Link check
 
 # The catalog is now over a thousand links, so rot is a maintenance problem
@@ -7,7 +10,7 @@ name: Link check
 on:
   schedule:
     - cron: '0 6 * * 1'   # Mondays, 06:00 UTC
-  workflow_dispatch:
+  workflow_dispatch: {}
 
 permissions:
   contents: read
@@ -15,7 +18,8 @@ permissions:
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: docker
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -78,24 +82,34 @@ jobs:
             echo "broken=false" >> "$GITHUB_OUTPUT"
           fi
 
+      # Forgejo's API, not actions/github-script (which speaks GitHub's). Forgejo
+      # takes label ids rather than names, so "link-rot" is looked up first and
+      # left off when the repository has no such label.
       - name: Open an issue for the failures
         if: steps.check.outputs.broken == 'true'
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
+        env:
+          TOKEN: ${{ github.token }}
+          API: ${{ github.server_url }}/api/v1/repos/${{ github.repository }}
+        run: |
+          node - <<'JS'
+          const fs = require('fs');
+          const { TOKEN, API } = process.env;
+          const h = { Authorization: `token ${TOKEN}`, 'Content-Type': 'application/json' };
+          (async () => {
             const body = fs.readFileSync('report.md', 'utf8');
             const title = `Broken catalog links — ${new Date().toISOString().slice(0, 10)}`;
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title,
-              body,
-              labels: ['link-rot'],
-            });
+            const lr = await fetch(API + '/labels?limit=50', { headers: h });
+            if (!lr.ok) throw new Error(`listing labels: HTTP ${lr.status}`);
+            const label = (await lr.json()).find((l) => l.name === 'link-rot');
+            const r = await fetch(API + '/issues', { method: 'POST', headers: h,
+              body: JSON.stringify({ title, body, ...(label ? { labels: [label.id] } : {}) }) });
+            if (!r.ok) throw new Error(`creating the issue: HTTP ${r.status} ${await r.text()}`);
+          })().catch((e) => { console.error(`::error::${e.message}`); process.exit(1); });
+          JS
 
       - name: Publish the report either way
-        uses: actions/upload-artifact@v4
+        if: always()
+        uses: actions/upload-artifact@v3
         with:
           name: link-report
           path: report.md

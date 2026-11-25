@@ -1,0 +1,30 @@
+# Forgejo CI (new, 2026-11-25; GitHub never ran a per-push check here, only the weekly link-check.yml,
+# which moved to .forgejo/workflows/link-check.yml): on the Beelink's runner, for every branch pushed to
+# Forgejo, so a branch is checked before it is merged or published. The job image (node:22-bookworm)
+# has python3. No network: the link sweep is the weekly workflow's job, not every push's.
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch: {}
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: docker
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # Schema and vocabulary of assets/json/software.json and meta.json, as the
+      # README says to run before a change. Warnings do not fail the run.
+      - name: tools/validate.py
+        run: python3 -I tools/validate.py
