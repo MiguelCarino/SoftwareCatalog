@@ -17,6 +17,13 @@ python3 tools/validate.py      # schema, vocabulary, placeholder install ids
 python3 tools/linkcheck.py     # fetch every link; BLOCKED (bot walls) is not a failure
 ```
 
+## Dependencies per platform
+
+Use: any current browser, nothing to install. A local copy has to be served, since the page fetches
+`assets/json/`: `python3 -m http.server`, then <http://localhost:8000>.\
+The data checks need Python 3, standard library only, on any platform (`sudo dnf install python3`,
+`sudo apt install python3`, `brew install python`, `winget install --id Python.Python.3.12`).
+
 ## Licensing
 
 **Mine — GNU Affero General Public License v3.0 or later.** Everything in this
