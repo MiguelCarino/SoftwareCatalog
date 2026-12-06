@@ -127,9 +127,10 @@
   {
     "name": "Gedit",
     "description": "Note taking",
-    "link": "https://gedit-technology.github.io/apps/gedit/",
+    "link": "https://gedit-text-editor.org/apps/gedit/",
     "icon": "fas fa-pencil",
     "value": "Gedit Note Taking Writing",
+    "status": "reviewing",
     "windows": "gnome.gedit",
     "macos": "gedit",
     "fedora": "",
@@ -410,9 +411,10 @@
   {
     "name": "Tor",
     "description": "Firefox using Tor network",
-    "link": "https://www.torproject.org/download/",
+    "link": "https://download.torproject.org/",
     "icon": "fab fa-t",
     "value": "Tor Firefox Gecko Browser",
+    "status": "reviewing",
     "windows": "TorProject.TorBrowser",
     "macos": "--cask tor-browser",
     "flatpak": "org.torproject.torbrowser-launcher",
@@ -1246,9 +1248,10 @@
   {
     "name": "Detexify",
     "description": "Symbol finder for LaTeX",
-    "link": "http://detexify.kirelabs.org/classify.html",
+    "link": "https://detexify.kirelabs.org/classify.html",
     "icon": "fas fa-pencil",
     "value": "Symbol finder for LaTeX",
+    "status": "reviewing",
     "windows": "",
     "macos": "",
     "fedora": "",
@@ -1352,9 +1355,10 @@
   {
     "name": "OpenSSH",
     "description": "SSH client and server. Built into Windows 10 and later, macOS and most Linux systems.",
-    "link": "https://www.openssh.com/",
+    "link": "https://www.openssh.org/",
     "icon": "fas fa-terminal",
     "value": "OpenSSH SSH client secure shell remote terminal",
+    "status": "reviewing",
     "tags": "remoteaccess sshclient",
     "windows": "Microsoft.OpenSSH.Preview",
     "macos": "",
@@ -2055,9 +2059,10 @@
   {
     "name": "Kiwix Catalog",
     "description": "Offline Web Browser",
-    "link": "https://library.kiwix.org/#lang=eng",
+    "link": "https://browse.library.kiwix.org/",
     "icon": "fas fa-k",
     "value": "Kiwix Offline Catalog, wikipedia offline files",
+    "status": "reviewing",
     "windows": "",
     "macos": "",
     "fedora": "",
@@ -2109,9 +2114,10 @@
   {
     "name": "Google Maps",
     "description": "Google global map",
-    "link": "https://maps.google.com/",
+    "link": "https://www.google.com/maps",
     "icon": "fas fa-map",
     "value": "Google Maps global",
+    "status": "reviewing",
     "windows": "",
     "macos": "",
     "fedora": "",
@@ -2127,9 +2133,10 @@
   {
     "name": "Apple Maps",
     "description": "Apple global map",
-    "link": "https://beta.maps.apple.com/",
+    "link": "https://maps.apple.com/",
     "icon": "fas fa-map",
     "value": "Apple Maps global",
+    "status": "reviewing",
     "windows": "",
     "macos": "",
     "fedora": "",
@@ -2454,24 +2461,6 @@
     ]
   },
   {
-    "name": "Annas Archive",
-    "description": "Largest truly open library",
-    "link": "https://annas-archive.org/",
-    "icon": "fas fa-book",
-    "value": "Annas Archive Largest Truly Open Library",
-    "windows": "",
-    "macos": "",
-    "fedora": "",
-    "debian": "",
-    "rhel": "",
-    "suse": "",
-    "flatpak": "",
-    "licence": "closed",
-    "categories": [
-      "STEM and Research"
-    ]
-  },
-  {
     "name": "Muscle Wiki",
     "description": "Muscle and Workout Wiki",
     "link": "https://musclewiki.com/",
@@ -2755,24 +2744,6 @@
     "suse": "",
     "flatpak": "",
     "licence": "reference",
-    "categories": [
-      "STEM and Research"
-    ]
-  },
-  {
-    "name": "litolutions",
-    "description": "Steb by step textbook solutions",
-    "link": "https://www.litsolutions.org/",
-    "icon": "fas fa-book",
-    "value": "Steb by step textbook solutions",
-    "windows": "",
-    "macos": "",
-    "fedora": "",
-    "debian": "",
-    "rhel": "",
-    "suse": "",
-    "flatpak": "",
-    "licence": "closed",
     "categories": [
       "STEM and Research"
     ]
@@ -3674,9 +3645,10 @@
   {
     "name": "CVE list by MITRE",
     "description": "The official repository of publicly known cybersecurity vulnerabilities.",
-    "link": "https://cve.mitre.org/",
+    "link": "https://www.cve.org/",
     "icon": "fas fa-bug",
     "value": "CVE Database for cybersecurity vulnerabilities",
+    "status": "reviewing",
     "licence": "reference",
     "categories": [
       "(Cyber)Security"
@@ -4193,9 +4165,10 @@
   {
     "name": "Copilot",
     "description": "Microsoft’s AI chat assistant",
-    "link": "https://copilot.microsoft.com/",
+    "link": "https://copilot.com/",
     "icon": "fas fa-robot",
     "value": "Copilot",
+    "status": "reviewing",
     "licence": "closed",
     "categories": [
       "AI / Machine learning"
@@ -4204,9 +4177,10 @@
   {
     "name": "Copilot Notebook",
     "description": "Copilot with a longer prompt editor for drafts and code",
-    "link": "https://copilot.microsoft.com/?showntbk=1",
+    "link": "https://copilot.com/",
     "icon": "fas fa-robot",
     "value": "Copilot Notebook",
+    "status": "reviewing",
     "licence": "closed",
     "categories": [
       "AI / Machine learning"
@@ -4373,9 +4347,10 @@
   {
     "name": "Notebooklm",
     "description": "AI-powered research assistant and note-taking tool by Google",
-    "link": "https://notebooklm.google.com/",
+    "link": "https://notebook.google.com/",
     "icon": "fab fa-google",
     "value": "AI-powered research assistant and note-taking tool by Google",
+    "status": "reviewing",
     "windows": "",
     "macos": "",
     "fedora": "",
@@ -4644,6 +4619,18 @@
     ]
   },
   {
+    "name": "OpenMouse",
+    "description": "Gaming mouse configurator in the browser: DPI, polling rate, buttons and RGB, no vendor software (Chromium, WebHID)",
+    "link": "https://openmouse.app/",
+    "icon": "fas fa-computer-mouse",
+    "value": "OpenMouse Gaming mouse configurator browser DPI polling rate buttons RGB WebHID no vendor software Hardware",
+    "status": "reviewing",
+    "licence": "AGPL-3.0",
+    "categories": [
+      "Hardware"
+    ]
+  },
+  {
     "name": "Shodan",
     "description": "Search Engine for Internet-Connected Devices",
     "link": "https://www.shodan.io/",
@@ -4873,9 +4860,10 @@
   {
     "name": "IBM Developer Open Source",
     "description": "IBM's open-source projects and developer resources.",
-    "link": "https://developer.ibm.com/open/",
+    "link": "https://www.ibm.com/opensource/",
     "icon": "fas fa-computer",
     "value": "IBM Open Source Projects",
+    "status": "reviewing",
     "licence": "reference",
     "categories": [
       "Open Source related"
@@ -4983,9 +4971,10 @@
   {
     "name": "macOS",
     "description": "Apple's desktop OS for Mac hardware.",
-    "link": "https://www.apple.com/macos/",
+    "link": "https://www.apple.com/os/macos/",
     "icon": "fab fa-apple",
     "value": "macOS apple mac desktop",
+    "status": "reviewing",
     "licence": "closed",
     "categories": [
       "Operating Systems"
@@ -5064,9 +5053,10 @@
   {
     "name": "Pop!_OS",
     "description": "System76's Ubuntu-based desktop, strong on NVIDIA and tiling.",
-    "link": "https://pop.system76.com/",
+    "link": "https://system76.com/pop",
     "icon": "fab fa-linux",
     "value": "Pop!_OS linux ubuntu system76 tiling desktop",
+    "status": "reviewing",
     "categories": [
       "Operating Systems"
     ]
@@ -5228,9 +5218,10 @@
   {
     "name": "OpenEyes",
     "description": "Open-source electronic health record built for ophthalmology.",
-    "link": "https://www.openeyes.org.uk/",
+    "link": "https://openeyes.apperta.org/",
     "icon": "fas fa-eye",
     "value": "OpenEyes ophthalmology EHR electronic health record open source eye",
+    "status": "reviewing",
     "categories": [
       "STEM and Research",
       "Open Source related"
@@ -5284,9 +5275,10 @@
   {
     "name": "GTFOBins",
     "description": "Curated list of Unix binaries abused to bypass local security restrictions.",
-    "link": "https://gtfobins.github.io/",
+    "link": "https://gtfobins.org/",
     "icon": "fas fa-terminal",
     "value": "GTFOBins unix linux binaries privilege escalation lolbas security pentest",
+    "status": "reviewing",
     "licence": "reference",
     "categories": [
       "(Cyber)Security"
@@ -5469,7 +5461,7 @@
   {
     "name": "PrusaSlicer",
     "description": "G-code slicer for FFF and SLA 3D printers",
-    "link": "https://www.prusa3d.com/page/prusaslicer_424/",
+    "link": "https://www.prusa3d.com/p/prusaslicer/",
     "icon": "fas fa-gears",
     "value": "PrusaSlicer G-code slicer for FFF and SLA 3D printers CAD and Manufacturing",
     "windows": "Prusa3D.PrusaSlicer",
@@ -5487,7 +5479,7 @@
   {
     "name": "OrcaSlicer",
     "description": "Slicer tuned for modern multi-material printers",
-    "link": "https://github.com/SoftFever/OrcaSlicer",
+    "link": "https://github.com/OrcaSlicer/OrcaSlicer",
     "icon": "fas fa-layer-group",
     "value": "OrcaSlicer Slicer tuned for modern multi-material printers CAD and Manufacturing",
     "windows": "",
@@ -6256,7 +6248,7 @@
   {
     "name": "TimescaleDB",
     "description": "Time series extension for PostgreSQL",
-    "link": "https://www.timescale.com/",
+    "link": "https://www.tigerdata.com/",
     "icon": "fas fa-database",
     "value": "TimescaleDB Time series extension for PostgreSQL Industrial Automation",
     "status": "reviewing",
@@ -6411,7 +6403,7 @@
   {
     "name": "NREL SAM",
     "description": "System Advisor Model for renewable energy projects",
-    "link": "https://github.com/NREL/SAM",
+    "link": "https://github.com/NatLabRockies/SAM",
     "icon": "fas fa-solar-panel",
     "value": "NREL SAM System Advisor Model for renewable energy projects Energy and Power",
     "status": "reviewing",
@@ -6713,7 +6705,7 @@
   {
     "name": "OpenQuake",
     "description": "Global earthquake hazard and risk calculation engine",
-    "link": "https://www.globalquakemodel.org/oq-getting-started",
+    "link": "https://www.globalquakemodel.org/product/openquake-engine",
     "icon": "fas fa-mountain",
     "value": "OpenQuake Global earthquake hazard and risk calculation engine Geoscience and Environment",
     "status": "reviewing",
@@ -6858,7 +6850,7 @@
   {
     "name": "Global Forest Watch",
     "description": "Near-real-time forest change monitoring",
-    "link": "https://www.globalforestwatch.org/",
+    "link": "https://globalnaturewatch.org/",
     "icon": "fas fa-tree",
     "value": "Global Forest Watch Near-real-time forest change monitoring Geoscience and Environment",
     "status": "reviewing",
@@ -7197,7 +7189,7 @@
   {
     "name": "RocketPy",
     "description": "Six degree of freedom rocket flight simulation",
-    "link": "https://rocketpy.org/",
+    "link": "https://rocketpy-team.github.io/",
     "icon": "fab fa-python",
     "value": "RocketPy Six degree of freedom rocket flight simulation Robotics and Aerospace",
     "status": "reviewing",
@@ -7386,7 +7378,7 @@
   {
     "name": "ASE",
     "description": "Atomic Simulation Environment for Python",
-    "link": "https://wiki.fysik.dtu.dk/ase/",
+    "link": "https://ase-lib.org/",
     "icon": "fas fa-shapes",
     "value": "ASE Atomic Simulation Environment for Python Chemistry and Materials",
     "status": "reviewing",
@@ -7726,7 +7718,7 @@
   {
     "name": "dcm4che",
     "description": "DICOM toolkit and dcm4chee archive server",
-    "link": "https://www.dcm4che.org/",
+    "link": "https://web.dcm4che.org/",
     "icon": "fas fa-x-ray",
     "value": "dcm4che DICOM toolkit and dcm4chee archive server Health Informatics",
     "status": "reviewing",
@@ -7941,7 +7933,7 @@
   {
     "name": "SNOMED CT Browser",
     "description": "International clinical terminology browser",
-    "link": "https://browser.ihtsdotools.org/",
+    "link": "https://snomedbrowser.org/",
     "icon": "fas fa-book-open",
     "value": "SNOMED CT Browser International clinical terminology browser Health Informatics",
     "status": "reviewing",
@@ -8243,7 +8235,7 @@
   {
     "name": "SIMBAD",
     "description": "Reference database for astronomical objects",
-    "link": "https://simbad.cds.unistra.fr/simbad/",
+    "link": "https://simbad.cds.unistra.fr/",
     "icon": "fas fa-database",
     "value": "SIMBAD Reference database for astronomical objects Physics and Astronomy",
     "status": "reviewing",
@@ -8324,7 +8316,7 @@
   {
     "name": "Gpredict",
     "description": "Real-time satellite tracking and pass prediction",
-    "link": "http://gpredict.oz9aec.net/",
+    "link": "https://oz9aec.dk/gpredict/",
     "icon": "fas fa-satellite",
     "value": "Gpredict Real-time satellite tracking and pass prediction Physics and Astronomy",
     "windows": "",
@@ -8731,7 +8723,7 @@
   {
     "name": "LabPlot",
     "description": "Data visualization and analysis from KDE",
-    "link": "https://labplot.kde.org/",
+    "link": "https://labplot.org/",
     "icon": "fas fa-chart-line",
     "value": "LabPlot Data visualization and analysis from KDE Numerical and Scientific Computing",
     "windows": "",
@@ -9107,7 +9099,7 @@
   {
     "name": "ERPNext",
     "description": "Open ERP with production planning and stock control",
-    "link": "https://erpnext.com/",
+    "link": "https://frappe.io/erpnext",
     "icon": "fas fa-building",
     "value": "ERPNext Open ERP with production planning and stock control Industry Operations",
     "status": "reviewing",
@@ -9297,7 +9289,7 @@
   {
     "name": "MOSIP",
     "description": "Modular open source foundational identity platform",
-    "link": "https://mosip.io/",
+    "link": "https://www.mosip.io/",
     "icon": "fas fa-key",
     "value": "MOSIP Modular open source foundational identity platform Government and Civic Tech",
     "status": "reviewing",
@@ -9366,7 +9358,7 @@
   {
     "name": "Open States",
     "description": "Tracks legislation across US state legislatures",
-    "link": "https://openstates.org/",
+    "link": "https://pluralpolicy.com/open/",
     "icon": "fas fa-flag-usa",
     "value": "Open States Tracks legislation across US state legislatures Government and Civic Tech",
     "status": "reviewing",
@@ -9424,21 +9416,9 @@
     ]
   },
   {
-    "name": "Code.gov",
-    "description": "Catalogue of United States federal open source code",
-    "link": "https://code.gov/",
-    "icon": "fas fa-database",
-    "value": "Code.gov Catalogue of United States federal open source code Government and Civic Tech",
-    "status": "reviewing",
-    "licence": "reference",
-    "categories": [
-      "Government and Civic Tech"
-    ]
-  },
-  {
     "name": "Joinup",
     "description": "European Commission open source and interoperability hub",
-    "link": "https://joinup.ec.europa.eu/",
+    "link": "https://interoperable-europe.ec.europa.eu/",
     "icon": "fas fa-sitemap",
     "value": "Joinup European Commission open source and interoperability hub Government and Civic Tech",
     "status": "reviewing",
@@ -9732,7 +9712,7 @@
   {
     "name": "Ghidra",
     "description": "Software reverse engineering suite released by the NSA",
-    "link": "https://ghidra-sre.org/",
+    "link": "https://github.com/NationalSecurityAgency/ghidra",
     "icon": "fas fa-magnifying-glass",
     "value": "Ghidra Software reverse engineering suite released by the NSA Security Operations and Forensics",
     "status": "reviewing",
@@ -9831,7 +9811,7 @@
   {
     "name": "OpenCTI",
     "description": "Cyber threat intelligence knowledge management",
-    "link": "https://filigran.io/solutions/open-cti/",
+    "link": "https://filigran.io/products/opencti",
     "icon": "fas fa-diagram-project",
     "value": "OpenCTI Cyber threat intelligence knowledge management Security Operations and Forensics",
     "status": "reviewing",
@@ -9990,7 +9970,7 @@
   {
     "name": "VeraCrypt",
     "description": "Disk encryption for files, volumes and system drives",
-    "link": "https://www.veracrypt.fr/",
+    "link": "https://veracrypt.io/",
     "icon": "fas fa-vault",
     "value": "VeraCrypt Disk encryption for files, volumes and system drives Security Operations and Forensics",
     "status": "reviewing",
@@ -10179,7 +10159,7 @@
   {
     "name": "NASA cFS",
     "description": "Core Flight System framework for spacecraft software",
-    "link": "https://cfs.gsfc.nasa.gov/",
+    "link": "https://etd.gsfc.nasa.gov/capabilities/core-flight-system/",
     "icon": "fas fa-microchip",
     "value": "NASA cFS Core Flight System framework for spacecraft software Space and Mission Operations",
     "status": "reviewing",
@@ -10563,7 +10543,7 @@
   {
     "name": "FLR",
     "description": "Fisheries stock assessment libraries for R",
-    "link": "https://flr-project.org/",
+    "link": "https://github.com/flr",
     "icon": "fab fa-r-project",
     "value": "FLR Fisheries stock assessment libraries for R Maritime and Ports",
     "status": "reviewing",
@@ -10776,7 +10756,7 @@
   {
     "name": "Global Runoff Data Centre",
     "description": "International river discharge data archive",
-    "link": "https://www.bafg.de/GRDC/",
+    "link": "https://grdc.bafg.de/",
     "icon": "fas fa-chart-line",
     "value": "Global Runoff Data Centre International river discharge data archive Hydrology and Water",
     "status": "reviewing",
@@ -10900,7 +10880,7 @@
   {
     "name": "Ipopt",
     "description": "Interior point solver for large nonlinear problems",
-    "link": "https://coin-or.github.io/Ipopt/",
+    "link": "https://www.coin-or.org/Ipopt/",
     "icon": "fas fa-arrow-trend-down",
     "value": "Ipopt Interior point solver for large nonlinear problems Process and Chemical Engineering",
     "status": "reviewing",
@@ -10988,7 +10968,7 @@
   {
     "name": "Timefold Solver",
     "description": "Constraint solver for scheduling and routing",
-    "link": "https://timefold.ai/open-source-solver",
+    "link": "https://timefold.ai/solver",
     "icon": "fas fa-train",
     "value": "Timefold Solver Constraint solver for scheduling and routing Process and Chemical Engineering",
     "status": "reviewing",
@@ -11089,7 +11069,7 @@
   {
     "name": "OMG SysML",
     "description": "Specification hub for the systems modelling language",
-    "link": "https://www.omgsysml.org/",
+    "link": "https://www.omg.org/sysml/",
     "icon": "fas fa-book",
     "value": "OMG SysML Specification hub for the systems modelling language Systems Engineering and Reliability",
     "status": "reviewing",
@@ -11255,7 +11235,7 @@
   {
     "name": "FreeSWITCH",
     "description": "Software-defined telecom switching platform",
-    "link": "https://freeswitch.com/",
+    "link": "https://signalwire.com/developers/freeswitch",
     "icon": "fas fa-phone",
     "value": "FreeSWITCH Software-defined telecom switching platform Telecom and Networking",
     "status": "reviewing",
@@ -11299,7 +11279,7 @@
   {
     "name": "NetBox",
     "description": "Source of truth for network documentation and IPAM",
-    "link": "https://netboxlabs.com/oss/netbox/",
+    "link": "https://netboxlabs.com/products/netbox/",
     "icon": "fas fa-boxes-stacked",
     "value": "NetBox Source of truth for network documentation and IPAM Telecom and Networking",
     "status": "reviewing",
@@ -12288,7 +12268,7 @@
   {
     "name": "SpiderFoot",
     "description": "Automated OSINT collection and correlation",
-    "link": "https://www.spiderfoot.net/",
+    "link": "https://github.com/smicallef/spiderfoot",
     "icon": "fas fa-landmark-dome",
     "value": "SpiderFoot Automated OSINT collection and correlation Journalism and Investigation",
     "status": "reviewing",
@@ -12556,7 +12536,7 @@
   {
     "name": "OpenTimelineIO",
     "description": "Interchange format for editorial timelines",
-    "link": "https://opentimeline.io/",
+    "link": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO",
     "icon": "fas fa-timeline",
     "value": "OpenTimelineIO Interchange format for editorial timelines Broadcast, Film and Audio Production",
     "status": "reviewing",
@@ -13088,7 +13068,7 @@
   {
     "name": "Q#",
     "description": "Language and simulator for quantum algorithms",
-    "link": "https://github.com/microsoft/qsharp",
+    "link": "https://github.com/microsoft/qdk",
     "icon": "fas fa-lock",
     "value": "Q# Language and simulator for quantum algorithms Quantum Computing",
     "status": "reviewing",
@@ -13584,7 +13564,7 @@
   {
     "name": "OpenMalaria",
     "description": "Simulation of malaria epidemiology and control",
-    "link": "https://github.com/SwissTPH/openmalaria",
+    "link": "https://github.com/OpenMalaria-Org/openmalaria",
     "icon": "fas fa-mosquito",
     "value": "OpenMalaria Simulation of malaria epidemiology and control Public Health and Epidemiology",
     "status": "reviewing",
@@ -13595,7 +13575,7 @@
   {
     "name": "CommCare",
     "description": "Mobile data collection for frontline health workers",
-    "link": "https://www.dimagi.com/commcare/",
+    "link": "https://commcare.dimagi.com/",
     "icon": "fas fa-notes-medical",
     "value": "CommCare Mobile data collection for frontline health workers Public Health and Epidemiology",
     "status": "reviewing",
@@ -13607,7 +13587,7 @@
   {
     "name": "RapidPro",
     "description": "Messaging workflows for public service delivery",
-    "link": "https://rapidpro.io/",
+    "link": "https://home.rapidpro.io/",
     "icon": "fas fa-tower-cell",
     "value": "RapidPro Messaging workflows for public service delivery Public Health and Epidemiology",
     "status": "reviewing",
@@ -14058,7 +14038,7 @@
   {
     "name": "3DCityDB",
     "description": "Database for managing virtual 3D city models",
-    "link": "https://www.3dcitydb.org/",
+    "link": "https://github.com/3dcitydb",
     "icon": "fas fa-database",
     "value": "3DCityDB Database for managing virtual 3D city models Urban Planning and Land",
     "status": "reviewing",
@@ -14506,7 +14486,7 @@
   {
     "name": "FreeSewing",
     "description": "Parametric sewing patterns generated to measure",
-    "link": "https://freesewing.org/",
+    "link": "https://freesewing.eu/",
     "icon": "fas fa-ruler",
     "value": "FreeSewing Parametric sewing patterns generated to measure Textiles and Craft",
     "status": "reviewing",
@@ -16149,7 +16129,7 @@
   {
     "name": "DOSBox Staging",
     "description": "The actively developed DOS emulator for old games",
-    "link": "https://dosbox-staging.github.io/",
+    "link": "https://www.dosbox-staging.org/",
     "icon": "fas fa-terminal",
     "value": "DOSBox Staging The actively developed DOS emulator for old games Emulation and Preservation",
     "categories": [
@@ -16341,7 +16321,7 @@
   {
     "name": "Ultima Ratio Regum",
     "description": "One person's attempt at a procedurally generated civilisation, in ASCII",
-    "link": "http://www.ultimaratioregum.co.uk/",
+    "link": "https://www.markrjohnsongames.com/",
     "icon": "fas fa-chess-rook",
     "value": "Ultima Ratio Regum One person's attempt at a procedurally generated civilisation, in ASCII Games With a Cult Following",
     "categories": [
@@ -16363,7 +16343,7 @@
   {
     "name": "OpenRCT2",
     "description": "RollerCoaster Tycoon 2, rewritten and extended",
-    "link": "https://openrct2.org/",
+    "link": "https://openrct2.io/",
     "icon": "fas fa-cart-flatbed",
     "value": "OpenRCT2 RollerCoaster Tycoon 2, rewritten and extended Games With a Cult Following",
     "categories": [
@@ -16583,7 +16563,7 @@
   {
     "name": "Marginalia Search",
     "description": "A search engine that deliberately favours obscure, non-commercial pages",
-    "link": "https://search.marginalia.nu/",
+    "link": "https://marginalia-search.com/",
     "icon": "fas fa-magnifying-glass",
     "value": "Marginalia Search A search engine that deliberately favours obscure, non-commercial pages The Small Web",
     "categories": [
@@ -17225,9 +17205,10 @@
   {
     "name": "Proxmox VE",
     "description": "Debian-based hypervisor with LXC containers, KVM virtual machines, ZFS, snapshots and built-in replication.",
-    "link": "https://www.proxmox.com/en/proxmox-virtual-environment",
+    "link": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
     "icon": "fa-solid fa-hard-drive",
     "value": "Proxmox VE Debian-based hypervisor with LXC containers, KVM virtual machines, ZFS, snapshots and built-in replication. storage hypervisor zfs lxc kvm replication offline self-hosted",
+    "status": "reviewing",
     "tags": "outage offgrid blackout",
     "categories": [
       "IT and DevOps"
@@ -18547,9 +18528,10 @@
   {
     "name": "age",
     "description": "File encryption with small public keys, one obvious command line and no configuration or key ring to maintain.",
-    "link": "https://age-encryption.org",
+    "link": "https://github.com/FiloSottile/age",
     "icon": "fa-solid fa-shield-halved",
     "value": "age File encryption with small public keys, one obvious command line and no configuration or key ring to maintain. security encryption archive m-disc keys offline self-hosted",
+    "status": "reviewing",
     "tags": "outage offgrid blackout",
     "categories": [
       "(Cyber)Security"
@@ -18746,5 +18728,536 @@
         "static"
       ]
     }
+  },
+  {
+    "name": "Solaar",
+    "description": "Linux manager for Logitech Unifying, Bolt and Lightspeed receivers, mice and keyboards",
+    "link": "https://pwr-solaar.github.io/Solaar/",
+    "icon": "fas fa-computer-mouse",
+    "value": "Solaar logitech unifying bolt receiver mouse keyboard battery pairing linux configurator Hardware",
+    "status": "reviewing",
+    "licence": "GPL-2.0",
+    "categories": [
+      "Hardware"
+    ]
+  },
+  {
+    "name": "OpenRGB",
+    "description": "Vendor-neutral RGB lighting control for motherboards, GPUs, RAM, keyboards, mice and fans",
+    "link": "https://openrgb.org/",
+    "icon": "fas fa-lightbulb",
+    "value": "OpenRGB rgb lighting led control motherboard gpu ram keyboard peripherals Hardware",
+    "status": "reviewing",
+    "licence": "GPL-2.0",
+    "categories": [
+      "Hardware"
+    ]
+  },
+  {
+    "name": "Vial",
+    "description": "Live keyboard remapping GUI for QMK-based keyboards, no reflashing needed",
+    "link": "https://get.vial.today/",
+    "icon": "fas fa-keyboard",
+    "value": "Vial keyboard keymap remap qmk firmware configurator layout Hardware",
+    "status": "reviewing",
+    "licence": "GPL-2.0",
+    "categories": [
+      "Hardware"
+    ]
+  },
+  {
+    "name": "OpenTabletDriver",
+    "description": "Cross-platform user-mode driver for graphics tablets from Wacom, Huion, XP-Pen and others",
+    "link": "https://opentabletdriver.net/",
+    "icon": "fas fa-pen-nib",
+    "value": "OpenTabletDriver drawing tablet driver wacom huion xp-pen pen osu Hardware",
+    "status": "reviewing",
+    "licence": "LGPL-3.0",
+    "categories": [
+      "Hardware"
+    ]
+  },
+  {
+    "name": "CoolerControl",
+    "description": "Fan, pump and cooling device monitor and controller for Linux with custom curves",
+    "link": "https://docs.coolercontrol.org/",
+    "icon": "fas fa-fan",
+    "value": "CoolerControl fan control cooling pump aio temperature curves liquidctl linux Hardware",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "Hardware"
+    ]
+  },
+  {
+    "name": "Heroic Games Launcher",
+    "description": "Open launcher for Epic, GOG and Amazon Prime Gaming libraries on Linux, Windows and macOS",
+    "link": "https://heroicgameslauncher.com/",
+    "icon": "fas fa-gamepad",
+    "value": "Heroic Games Launcher epic gog amazon games launcher wine proton linux Gaming and Entertainment",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "Gaming and Entertainment"
+    ]
+  },
+  {
+    "name": "Lutris",
+    "description": "Linux game manager that installs and runs games from many stores, Wine and emulators",
+    "link": "https://lutris.net/",
+    "icon": "fas fa-dice-d20",
+    "value": "Lutris linux games manager wine proton emulators installers launcher Gaming and Entertainment",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "Gaming and Entertainment"
+    ]
+  },
+  {
+    "name": "Sunshine",
+    "description": "Self-hosted game-streaming host for Moonlight clients, an open GeForce Experience alternative",
+    "link": "https://app.lizardbyte.dev/Sunshine/",
+    "icon": "fas fa-tv",
+    "value": "Sunshine game streaming host moonlight remote play self-hosted gpu encoding Gaming and Entertainment",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "Gaming and Entertainment"
+    ]
+  },
+  {
+    "name": "VLC",
+    "description": "Cross-platform media player that plays most audio and video formats, discs and streams",
+    "link": "https://www.videolan.org/vlc/",
+    "icon": "fas fa-play",
+    "value": "VLC media player video audio dvd streams codecs videolan Multimedia and Design",
+    "status": "reviewing",
+    "licence": "GPL-2.0-or-later",
+    "categories": [
+      "Multimedia and Design"
+    ]
+  },
+  {
+    "name": "HandBrake",
+    "description": "Video transcoder that converts files and discs to modern codecs with presets",
+    "link": "https://handbrake.fr/",
+    "icon": "fas fa-film",
+    "value": "HandBrake video transcoder converter h264 h265 av1 encode presets Multimedia and Design",
+    "status": "reviewing",
+    "licence": "GPL-2.0",
+    "categories": [
+      "Multimedia and Design"
+    ]
+  },
+  {
+    "name": "darktable",
+    "description": "Non-destructive RAW photo developer and photo library manager",
+    "link": "https://www.darktable.org/",
+    "icon": "fas fa-camera-retro",
+    "value": "darktable raw photo editor developer lightroom alternative photography Multimedia and Design",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "Multimedia and Design"
+    ]
+  },
+  {
+    "name": "LocalSend",
+    "description": "Sends files and text between nearby devices over the local network, no internet or account",
+    "link": "https://localsend.org/",
+    "icon": "fas fa-share-nodes",
+    "value": "LocalSend file transfer share local network airdrop alternative cross-platform Essentials",
+    "status": "reviewing",
+    "licence": "Apache-2.0",
+    "categories": [
+      "Essentials"
+    ]
+  },
+  {
+    "name": "Czkawka",
+    "description": "Finds duplicate files, similar images and videos, empty folders and broken files to free disk space",
+    "link": "https://github.com/qarmin/czkawka",
+    "icon": "fas fa-broom",
+    "value": "Czkawka duplicate finder similar images cleanup disk space krokiet Essentials",
+    "status": "reviewing",
+    "licence": "MIT AND GPL-3.0-only",
+    "categories": [
+      "Essentials"
+    ]
+  },
+  {
+    "name": "Gatus",
+    "description": "Health dashboard that checks HTTP, TCP, DNS and ICMP endpoints with conditions, alerts and a status page",
+    "link": "https://gatus.io",
+    "icon": "fas fa-heart-pulse",
+    "value": "Gatus uptime health check status page endpoint monitoring alerts Monitoring and Status",
+    "status": "reviewing",
+    "licence": "Apache-2.0",
+    "categories": [
+      "Monitoring and Status"
+    ]
+  },
+  {
+    "name": "Beszel",
+    "description": "Lightweight server monitor with Docker container stats, history and alerts, using a hub and agents",
+    "link": "https://beszel.dev",
+    "icon": "fas fa-server",
+    "value": "Beszel server monitoring docker container metrics hub agent alerts Monitoring and Status",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "Monitoring and Status"
+    ]
+  },
+  {
+    "name": "Headscale",
+    "description": "Self-hosted implementation of the Tailscale control server for a private WireGuard mesh network",
+    "link": "https://headscale.net",
+    "icon": "fas fa-network-wired",
+    "value": "Headscale tailscale control server wireguard mesh vpn self-hosted Telecom and Networking",
+    "status": "reviewing",
+    "licence": "BSD-3-Clause",
+    "categories": [
+      "Telecom and Networking"
+    ]
+  },
+  {
+    "name": "Trivy",
+    "description": "Scanner for vulnerabilities, misconfigurations, secrets and SBOMs in containers, repos and Kubernetes",
+    "link": "https://trivy.dev",
+    "icon": "fas fa-shield-virus",
+    "value": "Trivy vulnerability scanner container image sbom misconfiguration secrets kubernetes Security",
+    "status": "reviewing",
+    "licence": "Apache-2.0",
+    "categories": [
+      "(Cyber)Security"
+    ]
+  },
+  {
+    "name": "Nuclei",
+    "description": "Template-based vulnerability scanner for web apps, networks and cloud configs using YAML templates",
+    "link": "https://docs.projectdiscovery.io/opensource/nuclei/overview",
+    "icon": "fas fa-crosshairs",
+    "value": "Nuclei vulnerability scanner templates yaml pentest web network Security",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "(Cyber)Security"
+    ]
+  },
+  {
+    "name": "Pocket ID",
+    "description": "Simple OIDC provider that signs users in with passkeys only, for self-hosted services",
+    "link": "https://pocket-id.org",
+    "icon": "fas fa-fingerprint",
+    "value": "Pocket ID oidc identity provider passkeys sso authentication self-hosted Security",
+    "status": "reviewing",
+    "licence": "BSD-2-Clause",
+    "categories": [
+      "(Cyber)Security"
+    ]
+  },
+  {
+    "name": "Kanidm",
+    "description": "Identity management server with OAuth2/OIDC, LDAPS, RADIUS, passkeys and Unix login integration",
+    "link": "https://kanidm.com",
+    "icon": "fas fa-id-card",
+    "value": "Kanidm identity management oauth2 oidc ldap radius passkeys unix accounts IT and DevOps",
+    "status": "reviewing",
+    "licence": "MPL-2.0",
+    "categories": [
+      "IT and DevOps"
+    ]
+  },
+  {
+    "name": "Woodpecker CI",
+    "description": "Container-based CI/CD engine with YAML pipelines, works with Forgejo, Gitea, GitLab and GitHub",
+    "link": "https://woodpecker-ci.org",
+    "icon": "fas fa-gears",
+    "value": "Woodpecker CI cd pipelines containers forgejo gitea self-hosted IT and DevOps",
+    "status": "reviewing",
+    "licence": "Apache-2.0",
+    "categories": [
+      "IT and DevOps"
+    ]
+  },
+  {
+    "name": "VictoriaMetrics",
+    "description": "Time-series database and monitoring stack, compatible with Prometheus, with low memory and disk use",
+    "link": "https://victoriametrics.com",
+    "icon": "fas fa-chart-line",
+    "value": "VictoriaMetrics time series database prometheus metrics monitoring storage Monitoring and Status",
+    "status": "reviewing",
+    "licence": "open-core",
+    "categories": [
+      "Monitoring and Status"
+    ]
+  },
+  {
+    "name": "Healthchecks",
+    "description": "Cron job and heartbeat monitor that alerts when scheduled tasks fail to check in on time",
+    "link": "https://healthchecks.io",
+    "icon": "fas fa-clock",
+    "value": "Healthchecks cron job heartbeat monitoring dead man switch alerts Monitoring and Status",
+    "status": "reviewing",
+    "licence": "BSD-3-Clause",
+    "categories": [
+      "Monitoring and Status"
+    ]
+  },
+  {
+    "name": "Semaphore UI",
+    "description": "Web interface for running Ansible, Terraform/OpenTofu, PowerShell and shell jobs with access control",
+    "link": "https://semaphoreui.com",
+    "icon": "fas fa-terminal",
+    "value": "Semaphore UI ansible terraform opentofu automation web ui tasks IT and DevOps",
+    "status": "reviewing",
+    "licence": "open-core",
+    "categories": [
+      "IT and DevOps"
+    ]
+  },
+  {
+    "name": "KoboldCpp",
+    "description": "Single-file local LLM runner built on llama.cpp, with web UI, OpenAI-compatible API and GGUF support",
+    "link": "https://koboldcpp.net",
+    "icon": "fas fa-microchip",
+    "value": "KoboldCpp llama.cpp gguf local llm inference web ui openai api AI / Machine learning",
+    "status": "reviewing",
+    "licence": "AGPL-3.0",
+    "categories": [
+      "AI / Machine learning"
+    ]
+  },
+  {
+    "name": "llama-swap",
+    "description": "Proxy that starts and swaps llama-server and other local model servers on demand behind one API",
+    "link": "https://llama-swap.ai",
+    "icon": "fas fa-shuffle",
+    "value": "llama-swap llama.cpp llama-server model swapping proxy openai api local llm AI / Machine learning",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "AI / Machine learning"
+    ]
+  },
+  {
+    "name": "atopile",
+    "description": "Language and compiler for designing electronic circuit boards as code, with KiCad layout output",
+    "link": "https://atopile.io",
+    "icon": "fas fa-microchip",
+    "value": "atopile circuit board code compiler pcb kicad hardware Electronics and EDA",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "Electronics and EDA"
+    ]
+  },
+  {
+    "name": "Dune 3D",
+    "description": "Parametric 3D CAD desktop app with a constraint solver, from the author of Horizon EDA",
+    "link": "https://dune3d.org",
+    "icon": "fas fa-cube",
+    "value": "Dune 3D parametric cad 3d modelling constraint solver step CAD and Manufacturing",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "CAD and Manufacturing"
+    ]
+  },
+  {
+    "name": "CadQuery",
+    "description": "Python library for building parametric 3D CAD models as scripts, on the OpenCASCADE kernel",
+    "link": "https://cadquery.org",
+    "icon": "fas fa-code",
+    "value": "CadQuery python parametric cad scripting opencascade step stl CAD and Manufacturing",
+    "status": "reviewing",
+    "licence": "Apache-2.0",
+    "categories": [
+      "CAD and Manufacturing"
+    ]
+  },
+  {
+    "name": "InVesalius",
+    "description": "3D reconstruction of CT and MRI DICOM images into surfaces for viewing and 3D printing",
+    "link": "https://invesalius.github.io/",
+    "icon": "fas fa-x-ray",
+    "value": "InVesalius dicom ct mri 3d reconstruction segmentation medical imaging Health Informatics",
+    "status": "reviewing",
+    "licence": "GPL-2.0",
+    "categories": [
+      "Health Informatics"
+    ]
+  },
+  {
+    "name": "Medplum",
+    "description": "Self-hostable FHIR server and developer platform for building healthcare apps",
+    "link": "https://www.medplum.com",
+    "icon": "fas fa-notes-medical",
+    "value": "Medplum fhir server healthcare platform ehr api typescript Health Informatics",
+    "status": "reviewing",
+    "licence": "Apache-2.0",
+    "categories": [
+      "Health Informatics"
+    ]
+  },
+  {
+    "name": "DIPY",
+    "description": "Python library for diffusion MRI analysis: tractography, denoising, registration and microstructure",
+    "link": "https://dipy.org",
+    "icon": "fas fa-brain",
+    "value": "DIPY diffusion mri tractography neuroimaging python Health Informatics STEM and Research",
+    "status": "reviewing",
+    "licence": "BSD-3-Clause",
+    "categories": [
+      "Health Informatics",
+      "STEM and Research"
+    ]
+  },
+  {
+    "name": "GMT",
+    "description": "Generic Mapping Tools: command-line tools for processing geographic data and drawing publication maps",
+    "link": "https://www.generic-mapping-tools.org",
+    "icon": "fas fa-earth-americas",
+    "value": "GMT generic mapping tools maps projections grids geophysics Geoscience and Environment",
+    "status": "reviewing",
+    "licence": "LGPL-3.0-or-later",
+    "categories": [
+      "Geoscience and Environment"
+    ]
+  },
+  {
+    "name": "WhiteboxTools",
+    "description": "Geospatial analysis engine with 450+ tools for terrain, hydrology and LiDAR processing",
+    "link": "https://www.whiteboxgeo.com/",
+    "icon": "fas fa-mountain",
+    "value": "WhiteboxTools gis terrain hydrology lidar dem geospatial analysis Geoscience and Environment",
+    "status": "reviewing",
+    "licence": "open-core",
+    "categories": [
+      "Geoscience and Environment"
+    ]
+  },
+  {
+    "name": "Actual Budget",
+    "description": "Local-first personal budgeting app with envelope budgeting and optional self-hosted sync server",
+    "link": "https://actualbudget.org",
+    "icon": "fas fa-wallet",
+    "value": "Actual Budget personal finance envelope budgeting local-first self-hosted Finance, Banking and Accounting",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "Finance, Banking and Accounting"
+    ]
+  },
+  {
+    "name": "Ghostfolio",
+    "description": "Self-hostable wealth management dashboard for tracking stocks, ETFs and crypto holdings",
+    "link": "https://ghostfol.io",
+    "icon": "fas fa-chart-line",
+    "value": "Ghostfolio portfolio tracker investments stocks etf wealth self-hosted Finance, Banking and Accounting",
+    "status": "reviewing",
+    "licence": "AGPL-3.0",
+    "categories": [
+      "Finance, Banking and Accounting"
+    ]
+  },
+  {
+    "name": "Kimai",
+    "description": "Self-hosted web time tracker for teams, with projects, customers, invoices and reports",
+    "link": "https://www.kimai.org",
+    "icon": "fas fa-stopwatch",
+    "value": "Kimai time tracking timesheet invoices projects self-hosted Business Operations and Workflow",
+    "status": "reviewing",
+    "licence": "AGPL-3.0",
+    "categories": [
+      "Business Operations and Workflow"
+    ]
+  },
+  {
+    "name": "InvenTree",
+    "description": "Inventory and parts management system with stock tracking, BOMs, purchasing and a REST API",
+    "link": "https://inventree.org",
+    "icon": "fas fa-boxes-stacked",
+    "value": "InvenTree inventory stock parts bom purchasing self-hosted Business Operations and Workflow CAD and Manufacturing",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "Business Operations and Workflow",
+      "CAD and Manufacturing"
+    ]
+  },
+  {
+    "name": "OpenBoard",
+    "description": "Interactive whiteboard app for classrooms, made for touch screens and projectors",
+    "link": "https://openboard.ch/",
+    "icon": "fas fa-chalkboard",
+    "value": "OpenBoard interactive whiteboard classroom teaching touch screen Education and Learning",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "Education and Learning"
+    ]
+  },
+  {
+    "name": "Manim",
+    "description": "Python engine for making precise animated videos that explain mathematics",
+    "link": "https://www.manim.community",
+    "icon": "fas fa-square-root-variable",
+    "value": "Manim math animation python video explanation Education and Learning STEM and Research",
+    "status": "reviewing",
+    "licence": "MIT",
+    "categories": [
+      "Education and Learning",
+      "STEM and Research"
+    ]
+  },
+  {
+    "name": "Gephi",
+    "description": "Desktop app for exploring, analysing and visualising large networks and graphs",
+    "link": "https://gephi.org",
+    "icon": "fas fa-diagram-project",
+    "value": "Gephi network analysis graph visualisation social networks STEM and Research",
+    "status": "reviewing",
+    "licence": "GPL-3.0",
+    "categories": [
+      "STEM and Research"
+    ]
+  },
+  {
+    "name": "Anna's Archive",
+    "description": "Search engine across shadow libraries (LibGen, Sci-Hub, Z-Library) for books and papers; domains change often",
+    "link": "https://annas-archive.gl/",
+    "icon": "fas fa-book-atlas",
+    "value": "Anna's Archive books papers library ebooks shadow library LibGen Sci-Hub search STEM and Research",
+    "status": "reviewing",
+    "licence": "closed",
+    "categories": [
+      "STEM and Research"
+    ]
+  },
+  {
+    "name": "OpenStax",
+    "description": "Free, openly licensed, peer-reviewed college textbooks with worked examples and answer keys",
+    "link": "https://openstax.org/",
+    "icon": "fas fa-book-open",
+    "value": "OpenStax textbooks OER open educational resources worked examples answer keys math physics chemistry biology STEM and Research",
+    "status": "reviewing",
+    "licence": "CC-BY-4.0",
+    "categories": [
+      "STEM and Research"
+    ]
+  },
+  {
+    "name": "Code.gov (CMS rebuild)",
+    "description": "Inventory of US federal source code repositories by agency, rebuilt by CMS after Code.gov closed (work in progress)",
+    "link": "https://dsacms.github.io/code-gov/",
+    "icon": "fas fa-landmark",
+    "value": "Code.gov federal open source code inventory code.json agencies repositories SHARE IT Act Government and Civic Tech",
+    "status": "reviewing",
+    "licence": "reference",
+    "categories": [
+      "Government and Civic Tech"
+    ]
   }
 ]
