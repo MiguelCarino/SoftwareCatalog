@@ -166,7 +166,6 @@ const I18N = {
         'Install': 'Instalar',
         'Website': 'Sitio web',
         'Pick a category or search. Click a card to open its official site, or an install button to copy the command.': 'Elige una categoría o busca. Haz clic en una tarjeta para abrir su sitio oficial, o en un botón de instalación para copiar el comando.',
-        'Show other platforms': 'Mostrar otras plataformas',
         'Your system': 'Tu sistema',
         // Theme orb (navbar, left of the brand)
         'Toggle theme': 'Cambiar tema',
@@ -335,7 +334,6 @@ const I18N = {
         'Install': 'Instalar',
         'Website': 'Site',
         'Pick a category or search. Click a card to open its official site, or an install button to copy the command.': 'Escolha uma categoria ou pesquise. Clique em um cartão para abrir o site oficial, ou em um botão de instalação para copiar o comando.',
-        'Show other platforms': 'Mostrar outras plataformas',
         'Your system': 'Seu sistema',
         // Theme orb (navbar, left of the brand)
         'Toggle theme': 'Alternar tema',
@@ -504,7 +502,6 @@ const I18N = {
         'Install': 'インストール',
         'Website': 'ウェブサイト',
         'Pick a category or search. Click a card to open its official site, or an install button to copy the command.': 'カテゴリーを選ぶか検索してください。カードをクリックすると公式サイトが開き、インストールボタンでコマンドをコピーできます。',
-        'Show other platforms': '他のプラットフォームを表示',
         'Your system': 'お使いのシステム',
         // Theme orb (navbar, left of the brand)
         'Toggle theme': 'テーマを切り替え',
@@ -673,7 +670,6 @@ const I18N = {
         'Install': 'Установить',
         'Website': 'Сайт',
         'Pick a category or search. Click a card to open its official site, or an install button to copy the command.': 'Выберите категорию или воспользуйтесь поиском. Нажмите на карточку, чтобы открыть официальный сайт, или на кнопку установки, чтобы скопировать команду.',
-        'Show other platforms': 'Показать другие платформы',
         'Your system': 'Ваша система',
         // Theme orb (navbar, left of the brand)
         'Toggle theme': 'Сменить тему',

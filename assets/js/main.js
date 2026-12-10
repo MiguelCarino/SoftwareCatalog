@@ -500,42 +500,33 @@ function start(allServices, meta) {
         // stands out from the description above it
         const lbl = document.createElement('span');
         lbl.className = 'sub-row-lbl';
-        lbl.innerHTML = '<i class="fa-solid fa-download" aria-hidden="true"></i>' + escapeHtml(tr('Install'));
+        lbl.innerHTML = '<i class="fa-solid fa-download" aria-hidden="true"></i>' + escapeHtml(tr('Install')) +
+            '<span class="sub-row-pm" aria-hidden="true"></span>';
         row.appendChild(lbl);
-        // A picked Platform chip shows only its buttons. Otherwise the visitor's
-        // OS leads and the rest fold behind "+N" — unless the card has none for
-        // that OS, when they all show.
+        const pm = lbl.querySelector('.sub-row-pm');
+        // Every platform's button shows, icon only, the visitor's own OS first;
+        // a picked Platform chip still narrows them. Pointing at one (or
+        // focusing it) names its package manager after "Install".
         const defs = osDefs.filter(d => service[d.key] && (!F.plat || F.plat === d.platform));
-        const lead = F.plat || !MY_OS ? defs : defs.filter(d => d.platform === MY_OS);
-        const shown = lead.length ? lead : defs;
+        if (MY_OS) defs.sort((x, y) => (y.platform === MY_OS) - (x.platform === MY_OS));
         for (const def of defs) {
             const btn = document.createElement('button');
             btn.type = 'button';
             // a chip in its platform's own colours (Apple white, Fedora blue…)
             btn.className = 'os-icon p-' + def.platform + ' d-' + def.key;
-            btn.innerHTML = '<i class="' + def.icon + '" aria-hidden="true"></i><span>' + def.label + '</span>';
+            btn.innerHTML = '<i class="' + def.icon + '" aria-hidden="true"></i>';
             const cmd = def.cmd(service[def.key]);
             // the tip is the command itself, so you know what lands on the clipboard
             btn.dataset.tooltip = cmd;
-            btn.setAttribute('aria-label', tr(def.tip) + ' — ' + service.name);
+            btn.setAttribute('aria-label', tr(def.tip) + ' (' + def.label + ') — ' + service.name);
             btn.addEventListener('click', e => { e.stopPropagation(); copyToClipboard(cmd); });
-            btn.hidden = !shown.includes(def);
+            const name = () => { pm.textContent = def.label; };
+            const clear = () => { if (pm.textContent === def.label) pm.textContent = ''; };
+            btn.addEventListener('pointerenter', name);
+            btn.addEventListener('focus', name);
+            btn.addEventListener('pointerleave', clear);
+            btn.addEventListener('blur', clear);
             row.appendChild(btn);
-        }
-        const rest = defs.length - shown.length;
-        if (rest > 0) {
-            const more = document.createElement('button');
-            more.type = 'button';
-            more.className = 'os-more';
-            more.textContent = '+' + rest;
-            more.setAttribute('aria-label', tr('Show other platforms') + ' — ' + service.name);
-            more.dataset.tooltip = tr('Show other platforms');
-            more.addEventListener('click', e => {
-                e.stopPropagation();
-                row.querySelectorAll('.os-icon[hidden]').forEach(b => { b.hidden = false; });
-                more.remove();
-            });
-            row.appendChild(more);
         }
         return row;
     }
