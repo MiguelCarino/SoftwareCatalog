@@ -480,11 +480,11 @@ function start(allServices, meta) {
     // their own controls, and the source line names where the link goes.
     function buildOsRow(service) {
         const row = document.createElement('div');
-        row.className = 'sub-row';
+        row.className = 'sub-row install';
         // Nothing to install (a web app, a vendor page): the row's one button
         // is the site itself, so the card still ends on an action.
         if (!osDefs.some(d => service[d.key])) {
-            row.classList.add('web');
+            row.className = 'sub-row web';
             const a = document.createElement('a');
             a.className = 'os-icon p-web';
             a.href = service.link;
@@ -496,6 +496,8 @@ function start(allServices, meta) {
             row.appendChild(a);
             return row;
         }
+        // the chips sit in one tinted panel headed "Install", so the action
+        // stands out from the description above it
         const lbl = document.createElement('span');
         lbl.className = 'sub-row-lbl';
         lbl.innerHTML = '<i class="fa-solid fa-download" aria-hidden="true"></i>' + escapeHtml(tr('Install'));
@@ -509,8 +511,8 @@ function start(allServices, meta) {
         for (const def of defs) {
             const btn = document.createElement('button');
             btn.type = 'button';
-            // tonal chip, tinted by the platform it installs on
-            btn.className = 'os-icon p-' + def.platform;
+            // a chip in its platform's own colours (Apple white, Fedora blue…)
+            btn.className = 'os-icon p-' + def.platform + ' d-' + def.key;
             btn.innerHTML = '<i class="' + def.icon + '" aria-hidden="true"></i><span>' + def.label + '</span>';
             const cmd = def.cmd(service[def.key]);
             // the tip is the command itself, so you know what lands on the clipboard
@@ -546,6 +548,16 @@ function start(allServices, meta) {
         return '';
     }
 
+    // A Carino product wears its own mark (Branding's marks/, vendored in
+    // assets/marks/); everything else its Font Awesome icon.
+    function artOf(service, cls) {
+        if (service.mark) {
+            return '<img class="' + (cls ? cls + ' ' : '') + 'mark" src="assets/marks/' + encodeURIComponent(service.mark) +
+                '.svg" alt="" aria-hidden="true" width="100" height="100" loading="lazy" decoding="async">';
+        }
+        return '<i class="' + escapeHtml(service.icon) + (cls ? ' ' + cls : '') + '" aria-hidden="true"></i>';
+    }
+
     // App-store card: a cover with the programme's icon in its colour (and
     // the bookmark over it), then the name, its source, two lines of
     // description and the install chips.
@@ -559,7 +571,7 @@ function start(allServices, meta) {
 
         const cover = document.createElement('div');
         cover.className = 'sw-cover hue-' + hueOf(service.name);
-        cover.innerHTML = '<i class="' + escapeHtml(service.icon) + ' sw-art" aria-hidden="true"></i>';
+        cover.innerHTML = artOf(service, 'sw-art');
         const badge = badgeOf(service);
         if (badge) cover.insertAdjacentHTML('afterbegin', '<span class="sw-badge">' + escapeHtml(tr(badge)) + '</span>');
 
@@ -650,7 +662,7 @@ function start(allServices, meta) {
             '<h2 class="sf-name">' + escapeHtml(s.name) + '</h2><p class="sf-desc">' + escapeHtml(s.description) + '</p>' +
             '<div class="sf-actions"><a class="sf-cta" href="' + escapeHtml(s.link) + '" target="_blank" rel="noopener noreferrer">' +
             escapeHtml(tr('Visit site')) + ' <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></div>' +
-            '<div class="sf-art" aria-hidden="true"><i class="' + escapeHtml(s.icon) + '"></i></div>';
+            '<div class="sf-art" aria-hidden="true">' + artOf(s, '') + '</div>';
         // the banner has its own "Visit site", so it takes install chips only
         const row = buildOsRow(s);
         if (!row.classList.contains('web') && row.childNodes.length > 1) el.querySelector('.sf-actions').appendChild(row);
