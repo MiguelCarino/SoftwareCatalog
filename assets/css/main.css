@@ -35,10 +35,17 @@
     --sc-tip-fg: #f1f3f4;
     --sc-radius: 16px;
 
-    /* platform tints for the install chips: bg / fg */
-    --p-windows-bg: #e8f0fe; --p-windows-fg: #174ea6;
-    --p-mac-bg:     #eef0f2; --p-mac-fg:     #3c4043;
-    --p-linux-bg:   #e6f4ea; --p-linux-fg:   #0d652d;
+    /* install chips wear their platform's own colours: bg / fg */
+    --p-windows-bg: #0078d4; --p-windows-fg: #ffffff;
+    --p-mac-bg:     #ffffff; --p-mac-fg:     #000000;
+    --p-fedora-bg:  #3c6eb4; --p-fedora-fg:  #ffffff;
+    --p-debian-bg:  #c70036; --p-debian-fg:  #ffffff;
+    --p-rhel-bg:    #ee0000; --p-rhel-fg:    #ffffff;
+    --p-suse-bg:    #73ba25; --p-suse-fg:    #0b2105;
+    --p-flatpak-bg: #4a86cf; --p-flatpak-fg: #ffffff;
+    --p-web-bg:     #eef0f2; --p-web-fg:     #3c4043;
+    /* the panel the chips sit in */
+    --install-bg: var(--sc-primary-tonal); --install-fg: var(--sc-on-tonal);
 
     /* app-tile hues (light → base): the seven category colours (blue, red,
        amber, green, purple, teal, pink), so a tile always belongs to the family */
@@ -73,9 +80,7 @@
         --sc-hover: rgba(227, 227, 227, 0.08);
         --sc-shadow-1: 0 1px 2px rgba(0, 0, 0, .5); --sc-shadow-2: 0 2px 6px 2px rgba(0, 0, 0, .45);
         --sc-tip-bg: #e3e3e3; --sc-tip-fg: #1f1f1f;
-        --p-windows-bg: rgba(138, 180, 248, .14); --p-windows-fg: #a8c7fa;
-        --p-mac-bg: rgba(227, 227, 227, .09); --p-mac-fg: #d5d7d9;
-        --p-linux-bg: rgba(129, 201, 149, .14); --p-linux-fg: #9fdcaf;
+        --p-web-bg: rgba(227, 227, 227, .09); --p-web-fg: #d5d7d9;
         color-scheme: dark;
     }
     :root[data-carino-theme="color"]:not([data-theme="light"]) [class*="hue-"] { --art: var(--ta); }
@@ -325,6 +330,10 @@ html body #carinoNav { z-index: 70; }
 }
 .sw-art { font-size: 2.9rem; color: var(--art, var(--tb)); transition: transform .25s; }
 .card.entry.sw:hover .sw-art { transform: scale(1.07); }
+/* a Carino product's mark in place of the icon (gold on transparency) */
+img.mark { display: block; width: 64px; height: 64px; }
+.sf-art img.mark { width: 11rem; height: 11rem; }
+:root:not([data-carino-theme="color"]) img.mark.sw-art { background: none; }
 .sw-badge {
     position: absolute; top: 10px; left: 10px; padding: 4px 7px; border-radius: 4px;
     font-family: var(--sans); font-size: .62rem; font-weight: 700; line-height: 1; letter-spacing: .07em; text-transform: uppercase;
@@ -375,19 +384,33 @@ html body #carinoNav { z-index: 70; }
 .star-btn:focus-visible, .os-icon:focus-visible, .sw-body .e-title:focus-visible { outline: 2px solid var(--sc-primary); outline-offset: 2px; }
 
 .sub-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: auto; padding-top: 2px; }
-/* "Install" leads the chips, so the copy action explains itself */
-.sub-row-lbl { display: inline-flex; align-items: center; gap: 5px; margin-right: 2px; color: var(--sc-text-3); font-size: .74rem; font-weight: 600; }
-.sub-row-lbl i { font-size: .74rem; }
+/* the install chips sit in one tinted panel, "Install" written across its top */
+.sub-row.install {
+    padding: 7px 8px 8px; border-radius: 10px; gap: 6px;
+    background: var(--install-bg); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sc-primary) 30%, transparent);
+}
+.sub-row-lbl {
+    flex: 0 0 100%; display: flex; align-items: center; gap: 6px;
+    color: var(--install-fg); font-family: var(--sans); font-size: .7rem; font-weight: 800;
+    letter-spacing: .08em; text-transform: uppercase;
+}
+.sub-row-lbl i { font-size: .72rem; }
 /* tonal chip: OS glyph + the package manager it copies for */
 .os-icon {
     display: inline-flex; align-items: center; gap: 6px;
     height: 28px; padding: 0 9px 0 8px; border-radius: 8px; border: 0;
     font-family: var(--mono); font-size: .72rem; font-weight: 600;
-    background: var(--p-mac-bg); color: var(--p-mac-fg); cursor: pointer;
+    background: var(--p-web-bg); color: var(--p-web-fg); cursor: pointer;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .12);
     transition: filter .15s, box-shadow .15s;
 }
-.os-icon.p-windows { background: var(--p-windows-bg); color: var(--p-windows-fg); }
-.os-icon.p-linux   { background: var(--p-linux-bg);   color: var(--p-linux-fg); }
+.os-icon.d-windows { background: var(--p-windows-bg); color: var(--p-windows-fg); }
+.os-icon.d-macos   { background: var(--p-mac-bg);     color: var(--p-mac-fg); }
+.os-icon.d-fedora  { background: var(--p-fedora-bg);  color: var(--p-fedora-fg); }
+.os-icon.d-debian  { background: var(--p-debian-bg);  color: var(--p-debian-fg); }
+.os-icon.d-rhel    { background: var(--p-rhel-bg);    color: var(--p-rhel-fg); }
+.os-icon.d-suse    { background: var(--p-suse-bg);    color: var(--p-suse-fg); }
+.os-icon.d-flatpak { background: var(--p-flatpak-bg); color: var(--p-flatpak-fg); }
 .os-icon i { font-size: .82rem; }
 .os-icon[hidden] { display: none; }
 /* a web-only entry's one button: the site itself, a link styled as a chip */
@@ -616,6 +639,7 @@ html body #carinoNav { z-index: 70; }
     .sf-actions .sub-row { display: none; }   /* the shelf card below carries the install chips */
     .sf-art { align-self: start; }
     .sf-art i { font-size: 3.2rem; }
+    .sf-art img.mark { width: 3.6rem; height: 3.6rem; }
     .sf-hero > .sf-nav, .sf-shelf-head .sf-nav { display: none; }
     .sf-track { grid-auto-columns: 78%; margin: -4px -14px 0; padding: 4px 14px 12px; scroll-padding: 0 14px; }
     .sf-cat-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -660,10 +684,9 @@ html body #carinoNav { z-index: 70; }
     --sc-shadow-2: 0 10px 28px -14px rgba(234, 179, 8, .28), 0 2px 8px rgba(0, 0, 0, .6);
     --sc-tip-bg: #15130f;
     --sc-tip-fg: #f4f1ea;
-    /* install chips: one warm neutral; the OS glyph carries the gold */
-    --p-windows-bg: #14130f; --p-windows-fg: #e2dbcb;
-    --p-mac-bg:     #14130f; --p-mac-fg:     #e2dbcb;
-    --p-linux-bg:   #14130f; --p-linux-fg:   #e2dbcb;
+    /* the website chip stays a warm neutral; install chips keep their brand colours */
+    --p-web-bg: #14130f; --p-web-fg: #e2dbcb;
+    --install-bg: rgba(234, 179, 8, .1); --install-fg: #f6d56e;
     color-scheme: dark;
 }
 /* category identity, muted toward gold: c = icon tint, t/tt = hover tonal */
@@ -770,9 +793,10 @@ html body #carinoNav { z-index: 70; }
 :root:not([data-carino-theme="color"]) .hue-6 { --metal: linear-gradient(130deg, #fef9c3 0%, #fcd34d 50%, #ca8a04 100%); }  /* honey */
 :root:not([data-carino-theme="color"]) .sw-badge { background: #0b0b0b; border-color: rgba(234, 179, 8, .4); color: var(--sc-on-tonal); }
 
-:root:not([data-carino-theme="color"]) .os-icon { box-shadow: inset 0 0 0 1px #26231d; }
-:root:not([data-carino-theme="color"]) .os-icon i { color: var(--sc-primary); }
-:root:not([data-carino-theme="color"]) .os-icon:hover { box-shadow: inset 0 0 0 1px rgba(234, 179, 8, .5); color: #fff; }
+:root:not([data-carino-theme="color"]) .os-icon.p-web { box-shadow: inset 0 0 0 1px #26231d; }
+:root:not([data-carino-theme="color"]) .os-icon.p-web i { color: var(--sc-primary); }
+:root:not([data-carino-theme="color"]) .os-icon.p-web:hover { box-shadow: inset 0 0 0 1px rgba(234, 179, 8, .5); color: #fff; }
+:root:not([data-carino-theme="color"]) .os-icon:not(.p-web):hover { box-shadow: 0 0 0 1px rgba(234, 179, 8, .7); }
 :root:not([data-carino-theme="color"]) .os-more { border-color: #3a352a; }
 
 :root:not([data-carino-theme="color"]) .show-more { background: transparent; border-color: rgba(234, 179, 8, .4); }
@@ -893,6 +917,7 @@ html body #carinoNav { z-index: 70; }
     }
     .sub-grid .sw-cover, .sub-grid .sw-body { display: contents; }
     .sub-grid .sw-art { grid-area: art; align-self: start; justify-self: center; margin-top: 3px; font-size: 1.9rem; }
+    .sub-grid img.mark.sw-art { width: 40px; height: 40px; margin-top: 0; }
     .sub-grid .sw-body .e-title { grid-area: title; padding-right: 30px; }
     .sub-grid .card.entry.sw .src-line { grid-area: src; margin: 1px 0 0; }
     .sub-grid .sw-badge { grid-area: badge; position: static; justify-self: start; margin-top: 6px; }
