@@ -540,11 +540,16 @@ function start(allServices, meta) {
     }
 
     // A Carino product wears its own mark (Branding's marks/, vendored in
-    // assets/marks/); everything else its Font Awesome icon.
+    // assets/marks/); everything else its Font Awesome icon. The colour
+    // theme shows the mark's <stem>-color.svg instead: both are in the page
+    // and CSS shows one, so the theme switch needs no re-render (a hidden
+    // lazy image is never fetched). The hub's bare C has no colour version.
     function artOf(service, cls) {
         if (service.mark) {
-            return '<img class="' + (cls ? cls + ' ' : '') + 'mark" src="assets/marks/' + encodeURIComponent(service.mark) +
-                '.svg" alt="" aria-hidden="true" width="100" height="100" loading="lazy" decoding="async">';
+            const img = (file, kind) => '<img class="' + (cls ? cls + ' ' : '') + 'mark ' + kind + '" src="assets/marks/' +
+                encodeURIComponent(file) + '.svg" alt="" aria-hidden="true" width="100" height="100" loading="lazy" decoding="async">';
+            if (service.mark === 'carino') return img('carino', 'mark-gold');
+            return img(service.mark, 'mark-gold swap') + img(service.mark + '-color', 'mark-color');
         }
         return '<i class="' + escapeHtml(service.icon) + (cls ? ' ' + cls : '') + '" aria-hidden="true"></i>';
     }
