@@ -331,6 +331,9 @@ html body #carinoNav { z-index: 70; }
 .card.entry.sw:hover .sw-art { transform: scale(1.07); }
 /* a Carino product's mark in place of the icon (gold on transparency) */
 img.mark { display: block; width: 64px; height: 64px; }
+/* the colour theme swaps each mark for its colour version */
+img.mark-color, :root[data-carino-theme="color"] img.mark-gold.swap { display: none; }
+:root[data-carino-theme="color"] img.mark-color { display: block; }
 .sf-art img.mark { width: 11rem; height: 11rem; }
 :root:not([data-carino-theme="color"]) img.mark.sw-art { background: none; }
 .sw-badge {
