@@ -1,10 +1,13 @@
 # Software Catalog
  Straight links and commands\
 Website: https://software.carino.systems
-<img width="1364" height="853" alt="image" src="https://github.com/user-attachments/assets/dd7a3370-1639-4cce-b35c-4bce70a750d3" />\
+<img width="1364" height="853" alt="The catalogue's front page: featured banner, categories and the curated shelf" src="docs/screenshots/home.webp" />\
 
 Searching updates page url, which can be shared and show the results of its query.\
-<img width="1364" height="853" alt="image" src="https://github.com/user-attachments/assets/d6d92ed3-31a8-4113-826e-baf3e9be1339" />
+<img width="1364" height="853" alt="A search for dicom, with install buttons in each platform's colours" src="docs/screenshots/search.webp" />
+
+The colour theme: each Carino product wears its mark in colour.\
+<img width="1364" height="853" alt="The Carino Systems tab in the colour theme" src="docs/screenshots/color.webp" />
 
 ## Data checks
 
