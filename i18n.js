@@ -6,6 +6,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // Translation sweep: strings that stayed in English
         "More": "Más",
         'Late shift.': 'Turno nocturno.',
@@ -181,6 +182,7 @@ const I18N = {
         'carousel': 'carrusel',
     },
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         // Translation sweep: strings that stayed in English
         "More": "Mais",
         'Late shift.': 'Turno da noite.',
@@ -349,6 +351,7 @@ const I18N = {
         'carousel': 'carrossel',
     },
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         // Translation sweep: strings that stayed in English
         "More": "その他",
         'Late shift.': '夜勤お疲れさま。',
@@ -517,6 +520,7 @@ const I18N = {
         'carousel': 'カルーセル',
     },
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         // Translation sweep: strings that stayed in English
         "More": "Ещё",
         'Late shift.': 'Ночная смена.',
