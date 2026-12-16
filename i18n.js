@@ -6,7 +6,7 @@
 
 const I18N = {
     es: {
-        'JavaScript licence information': 'Información de licencias de JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // Translation sweep: strings that stayed in English
         "More": "Más",
         'Late shift.': 'Turno nocturno.',
@@ -182,7 +182,7 @@ const I18N = {
         'carousel': 'carrusel',
     },
     'pt-BR': {
-        'JavaScript licence information': 'Informações de licença do JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // Translation sweep: strings that stayed in English
         "More": "Mais",
         'Late shift.': 'Turno da noite.',
@@ -351,7 +351,7 @@ const I18N = {
         'carousel': 'carrossel',
     },
     ja: {
-        'JavaScript licence information': 'JavaScriptのライセンス情報',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // Translation sweep: strings that stayed in English
         "More": "その他",
         'Late shift.': '夜勤お疲れさま。',
@@ -520,7 +520,7 @@ const I18N = {
         'carousel': 'カルーセル',
     },
     ru: {
-        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // Translation sweep: strings that stayed in English
         "More": "Ещё",
         'Late shift.': 'Ночная смена.',
