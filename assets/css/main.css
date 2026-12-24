@@ -468,7 +468,7 @@ img.mark-color, :root[data-carino-theme="color"] img.mark-gold.swap { display: n
    the gold look; Colourful takes the status colours of carino-theme.css. */
 /* carino-ui.css tints the gold toast at 10% over nothing, so whatever it
    floats over shows through the text; the same tint over a solid well. */
-:root:not([data-carino-theme="color"]) .toast.ok  { background: color-mix(in srgb, #22c55e 10%, #0d0d0d); }
+:root:not([data-carino-theme="color"]) .toast.ok  { background: color-mix(in srgb, var(--ok) 10%, #0d0d0d); }
 :root:not([data-carino-theme="color"]) .toast.err { background: color-mix(in srgb, #ef4444 10%, #0d0d0d); }
 :root[data-carino-theme="color"] .toast { box-shadow: var(--sc-shadow-2); }
 :root[data-carino-theme="color"] .toast.ok  { color: #0d652d; background: #e6f4ea; border-color: #a8dab5; }
