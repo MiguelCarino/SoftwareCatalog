@@ -14712,11 +14712,11 @@
   },
   {
     "name": "Carino Learn",
-    "description": "Interactive courses and labs — assembly, GNU, Linux, Git, networking, regex, crypto, quantum, DICOM, HL7, ISO 27001, survival languages",
+    "description": "Interactive courses and labs — assembly, GNU, Linux, Git, networking, regex, crypto, quantum, DICOM, HL7, ISO 27001",
     "link": "https://learn.carino.systems/",
     "icon": "fas fa-graduation-cap",
     "mark": "learn",
-    "value": "Carino Learn Interactive courses and labs — assembly, GNU, Linux, Git, networking, regex, crypto, quantum, DICOM, HL7, ISO 27001, survival languages Carino Systems fleet",
+    "value": "Carino Learn Interactive courses and labs — assembly, GNU, Linux, Git, networking, regex, crypto, quantum, DICOM, HL7, ISO 27001 Carino Systems fleet",
     "categories": [
       "Carino Systems"
     ]
